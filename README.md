@@ -9,11 +9,10 @@ By eliminating manual data entry errors and ensuring consistency through departm
 
 ## Tech Stack
 
-- **Language:** PHP / JavaScript
-- **Framework:** Laravel (Backend API) / React (Frontend)
+- **Language:** PHP 8+ / TypeScript
+- **Framework:** React Native for Web (Expo) / Vanilla PHP REST API
 - **Database:** MySQL
-- **Architecture:** Layered Service Architecture  
-  *(Report Generation Service, Consolidation Engine, Access Control)*
+- **Architecture:** Client-Server API Architecture with Context API State Management
 
 ## Installation Guide
 
@@ -27,20 +26,12 @@ cd Post-Evaluation-Module---Quintela
 ### Install Dependencies
 
 ```bash
-composer install
+# Start the XAMPP/WAMP Apache & MySQL servers
+
+# In the Front-End directory
+cd Front-End
 npm install
-pip install -r requirements.txt
-```
-
-### Set Up Environment Variables
-
-Copy `.env.example` to `.env` and fill in the required values.
-
-### Run the Application
-
-```bash
-php artisan serve
-npm run dev
+npm run web
 ```
 
 ## Features
@@ -79,13 +70,8 @@ npm run dev
 
 ## Database Entities
 
-- `USER`
-- `STUDENT_INFO`
-- `RESEARCH_GROUP`
-- `EVALUATION_RESULT`
-- `CONSOLIDATED_REPORT`
-- `FINAL_VERDICT`
-- `AUDIT_LOG`
+- `panelist_evaluations`
+- `consolidated_reports`
 
 ## Branch
 
